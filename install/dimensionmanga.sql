@@ -136,8 +136,8 @@ CREATE TABLE `usuario` (
 --
 
 INSERT INTO `usuario` (`id_usuario`, `nombre`, `mail`, `clave`, `super_user`) VALUES
-(1, 'Antonela_Admin', 'antonela@admin.php', '$2y$10$r5yosfSVwLgCbprBrolX9us1zbq2WkCQFCrd5PCxAC/kMsBfYrzey', 1),
-(2, 'antonela93', 'user1@dimensionmanga.php', '$2y$10$LfBkxAtvphLHBApLMYyZJuaFik29bP0RRPir4pbPYLzfzHMQUk.yO', 0);
+(1, 'Demo 1', 'demo1@example.invalid', 'disabled', 0),
+(2, 'Demo 2', 'demo2@example.invalid', 'disabled', 0);
 
 --
 -- Índices para tablas volcadas
